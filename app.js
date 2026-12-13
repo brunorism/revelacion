@@ -68,7 +68,7 @@ envelope.addEventListener("click", () => {
 
   const gifts = document.createElement("a"); 
   gifts.className = "invitation-link";
-  gifts.href = "./gift_list.html";
+  gifts.href = init_lang === "pt-BR" ? "./gift_list_br.html" : "./gift_list_jp.html";
   gifts.textContent = init_lang === "pt-BR" ? "Lista de presentes" : "ギフトリスト";
 
   actions.append(rsvp, gifts);
