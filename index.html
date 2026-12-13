@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html class="locked">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17211d">
+  <title>Magical Invitation</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=IM+Fell+English:ital@0;1&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+  <main class="page">
+    <section class="intro" aria-label="Envelope opening">
+      <span class="sparkle sparkle-one" aria-hidden="true">✦</span>
+      <span class="sparkle sparkle-two" aria-hidden="true">✧</span>
+      <span class="sparkle sparkle-three" aria-hidden="true">✦</span>
+
+      <div class="floating-candles" aria-hidden="true">
+        <span class="candle candle-one">🕯️</span>
+        <span class="candle candle-two">🕯️</span>
+        <span class="candle candle-three">🕯️</span>
+      </div>
+
+      <div class="intro-inner">
+	<div class="eyebrow"><span data-i18n="header"></span></div>
+	<h1><span data-i18n="title"></span></h1>
+
+        <button
+          class="envelope"
+          id="openLetter"
+          type="button"
+          aria-label="Open the envelope and view the invitation"
+          aria-expanded="false"
+          aria-controls="letter"
+        >
+          <span class="envelope-back"></span>
+          <span class="envelope-flap"></span>
+          <span class="envelope-front"></span>
+          <!-- <span class="seal" aria-hidden="true">✦</span> -->
+          <div class="seal" aria-hidden="true">
+            <svg viewBox="0 0 48 48">
+              <path d="M10 9h28v18c0 7-7 11-14 15-7-4-14-8-14-15z"
+                    fill="none" stroke="currentColor" stroke-width="2.2"/>
+              <path d="M24 10v28M11 23h26"
+                    fill="none" stroke="currentColor" stroke-width="1.5"/>
+              <text x="24" y="29" text-anchor="middle"
+                    fill="currentColor" font-size="17"
+                    font-family="Georgia, serif" font-weight="bold">H</text>
+            </svg>
+          </div>
+        </button>
+
+        <div data-i18n="hint1" class="open-hint"></div>
+        <div data-i18n="hint2" class="open-hint"></div>
+      </div>
+    </section>
+
+    <section
+    class="image-invitation"
+    id="letter">
+    </section>
+
+    <footer data-i18n="footer" class="footer"></footer>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
