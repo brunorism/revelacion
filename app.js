@@ -1,14 +1,14 @@
 const translations = {
     ja: {
-	header: "ホグワーツより",
-	title: "魔法なお届け",
-	hint1: "封筒をクリックして魔法をかける",
+	header: "魔法の世界より",
+	title: "ホグワーツから挑戦状",
+	hint1: "封筒をクリックしてみて！",
 	hint2: "出欠の回答を忘れずに！（ページ下部）",
 	footer: "どんなに暗い時代でも、幸福は見つけられる。明かりをつけることさえ忘れなければ。",
     },
     "pt-BR": {
-        header: "Diretamente de Hogwarts",
-	title: "Entrega Especial",
+        header: "Diretamente do mundo da magia",
+	title: "Carta de Hogwarts",
 	hint1: "Clique no envelope e veja a magia acontecer!",
 	hint2: "Não esqueça de marcar presença! (No fim da página)",
 	footer: "\"A felicidade pode ser encontrada mesmo nas horas mais difíceis, se você lembrar de acender a luz.\""
